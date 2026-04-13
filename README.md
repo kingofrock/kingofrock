@@ -30,5 +30,5 @@ skills land as they prove themselves.
   act outperform the ones that rush
 - **Methodology over frameworks** — how you work with agents
   matters more than which tools you use
-- **Ship the thing, then share what you learned** — work in the
-  open, where it earns its keep
+- **Ship the thing, then share what you learned** — where you can, work in the
+  open, sunlight is the best disinfectant.
